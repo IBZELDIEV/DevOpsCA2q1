@@ -1,0 +1,542 @@
+    1  nano count2.sh
+    2  nano count3.sh
+    3  nano count4.sh
+    4  nano count5.sh
+    5  nano count 6.sh
+    6  nano count6.sh
+    7  nano count7.sh
+    8  nano count8.sh
+    9  nano count9.sh
+   10  nano count10.sh
+   11  bash count1.sh
+   12  bash count2.sh
+   13  chmod +x count*.sh
+   14  bash count1.sh
+   15  git add .
+   16  git commit -m "Add 10 counting scripts"
+   17  git push origin main
+   18  git remote set-url origin git@github.com:IBZELDIEV/devsopsProj.git
+   19  ssh -T git@github.com
+   20  git push origin main
+   21  nano count10.sh
+   22  bash count1.sh
+   23  git add count10.sh
+   24  git commit -m "change count10 to TEN",fixes #12"
+   25  git push origin main
+   26  git commit --allow-empty -m "Fix count10 output to TEN, fixes #12"
+   27  git push origin main
+   28  gemini
+   29  gcloud config set project certain-nexus-470803-i4
+   30  export GOOGLE_CLOUD_PROJECT=certain-nexus-470803-i4
+   31  gcloud services enable cloudaicompanion.googleapis.com
+   32  gcloud auth list
+   33  gcloud projects add-iam-policy-binding certain-nexus-470803-i4 --member="user:assassinscreedblackflag897@gmail.com" --role="roles/cloudaicompanion.user"
+   34  gcloud projects add-iam-policy-binding certain-nexus-470803-i4 --member="user:assassinscreedblackflag897@gmail.com" --role="roles/serviceusage.serviceUsageConsumer"
+   35  gemini
+   36  npm install -g @openai/codex
+   37  code
+   38  codex logout
+   39  curl -fsSL https://opencode.ai/v2/install | bash
+   40  opencode
+   41  opencode --version
+   42  exec $SHELL
+   43  opencode --version
+   44  codex
+   45  codex
+   46  opencode
+   47  codex login --device-auth
+   48  gemini
+   49  opencode
+   50  python -m pip install aider-chat
+   51  aider --model openai/gpt-4o
+   52  ree-sitter-language-pack-0.13.0 tree-sitter-yaml-0.7.2 typer-0.23.0 typer-slim-0.23.0 typing-extensions-4.15.0 typing-inspection-0.4.2 urllib3-2.6.3 watchfiles-1.1.1 wcwidth-0.6.0 yarl-1.22.0 zipp-3.23.0
+   53  assassinscreedblackflag897@cloudshell:~ (certain-nexus-470803-i4)$ 
+   54  assassinscreedblackflag897@cloudshell:~ (certain-nexus-470803-i4)$ aider --model openai/gpt-4o
+   55  -bash: aider: command not found
+   56  assassinscreedblackflag897@cloudshell:~ (certain-nexus-470803-i4)$ python -m pip show aider-chat
+   57  git clone https://github.com/pearse1104/x00215326.git
+   58  git remote set-url origin git@github.com:pearse1104/x00215326.git
+   59  ls
+   60  cd devops
+   61  pwd
+   62  git status
+   63  ls
+   64  ssh -T git@github.com
+   65  git remote set-url origin git@github.com:pearse1104/x00215326.git
+   66  ls
+   67  git clone git@github.com:pearse1104/x00215326.git
+   68  ls
+   69  cd x00215326
+   70  git status
+   71  cat hello.txt
+   72  echo "test." > hello.tx
+   73  ls
+   74  rm hello.tx
+   75  ls
+   76  echo "test." > hello.txt
+   77  ls
+   78  git add hello.txt
+   79  git commit -m "Add hello.txt test file"
+   80  git push origin main
+   81  ls
+   82  cd
+   83  cd devops
+   84  ls
+   85  git clone https://github.com/pearse1104/CA1-SOFTWARE.git
+   86  ls
+   87  cd CA1-SOFTWARE
+   88  bash user-setup.sh
+   89  ls
+   90  git remote add origin@github.com:IBZELDIEV/devopsCA1sw.git
+   91  git status
+   92  git add .
+   93  git push -u origin main
+   94  ssh -T git@github
+   95  ssh -T git@github.com
+   96  git remote add origin@github.com:IBZELDIEV/devopsCA1sw.git
+   97  git init
+   98  git push -u origin main
+   99  git remote -v
+  100  git remote set-url origin git@github.com:IBZELDIEV/devopsCA1sw.git
+  101  ssh -T git@github.com
+  102  git add .
+  103  git commit -m "2 files"
+  104  git push -u origin main
+  105  ls
+  106  git clone git@github.com:pearse1104/x00215326.git
+  107  ls
+  108  bash user-setup.sh
+  109  ls
+  110  git add .
+  111  cd ..
+  112  ls
+  113  git clone https://github.com/pearse1104/x00215326
+  114  ls
+  115  cd x00215326
+  116  ls
+  117  pwd
+  118  cd ..
+  119  ls
+  120  cd CA1-SOFTWARE
+  121  LS
+  122  ls
+  123  LS
+  124  ls
+  125  cd devops
+  126  ;ls
+  127  ls
+  128  mkdir -p ~/v1 ~/v2
+  129  ls
+  130  ls ~
+  131  cd ..
+  132  ls
+  133  rmdir ~/v1 ~/v2
+  134  ls
+  135  cd devops
+  136  ls
+  137  cd ..
+  138  ls
+  139  cd e
+  140  cd devops
+  141  ls
+  142  mkdir v1
+  143  mkdir v2
+  144  ls
+  145  rmdir v1 v2
+  146  ls
+  147  cd devops
+  148  mkdir v1 v2
+  149  ls
+  150  cd devops
+  151  ls
+  152  cd v1
+  153  ls
+  154  git clone https://github.com/IBZELDIEV/devsopsproj.git
+  155  cd ..
+  156  cd v2
+  157  git clone https://github.com/IBZELDIEV/devsopsproj.git
+  158  ls
+  159  cd ..
+  160  cd v1
+  161  ls
+  162  cd ..
+  163  cd v1
+  164  git switch -c ONE-V1
+  165  ls
+  166  cd devopsproj
+  167  cd devsopspoj
+  168  ls
+  169  cd devsopsproj
+  170  git switch -c ONE-V1
+  171  cd ..
+  172  cd v2
+  173  cd devsopsproj
+  174  git switch -c ONE-V2
+  175  cd ~/devops/v1/devsopsproj
+  176  ls
+  177  nano count1.sh
+  178  cat count1.sh
+  179  git status
+  180  git add
+  181  git add count1.sh
+  182  git commit -m "Change count1 output to ONE(1)"
+  183  git push -u origin ONE-V1
+  184  git remote set-url origin git@github.com:IBZELDIEV/devsopsproj.git
+  185  git remote -v
+  186  git push -u origin ONE-V1
+  187  cd ~/devops/v2/devsopsproj
+  188  git branch
+  189  ls
+  190  nano count1.sh
+  191  cat count1.sh
+  192  git branch
+  193  git add count1.sh
+  194  git commit -m "Change count1 output to 1(ONE)"
+  195  git push -u origin ONE-V2
+  196  git remote set-url origin git@github.com:IBZELDIEV/devsopsproj.git
+  197  git push -u origin ONE-V2
+  198  ls
+  199  cd ~/devops/v2/devsopsproj
+  200  git fetch origin
+  201  git merge origin/main
+  202  nano count1.sh
+  203  cat count1.sh
+  204  git add count1.sh
+  205  git commit -m "Resolve merge conflict in count1.sh"
+  206  git push origin ONE-V2
+  207  cd ~/devops
+  208  ls
+  209  mkdir v1-2
+  210  mkdir v2-2
+  211  ls
+  212  cd ~/devops/v1-2
+  213  git clone git@github.com:IBZELDIEV/devsopsproj.git
+  214  cd devsopsproj
+  215  git switch -c TWO-V1
+  216  cd ~/devops/v2-2
+  217  git clone git@github.com:IBZELDIEV/devsopsproj.git
+  218  cd devsopsproj
+  219  git switch -c TWO-V2
+  220  git branch
+  221  cd ~/devops/v1-2/devsopsproj
+  222  git branch
+  223  nano count2.sh
+  224  git add count2.sh
+  225  git commit -m "Change count2 output to TWO(2)"
+  226  git remote set-url origin git@github.com:IBZELDIEV/devsopsproj.git
+  227  git push -u origin TWO-V1
+  228  cd ~/devops/v2-2/devsopsproj
+  229  nano count2.sh
+  230  git add count2.sh
+  231  git commit -m "Change count2 output to 2(TWO)"
+  232  git remote set-url origin git@github.com:IBZELDIEV/devsopsproj.git
+  233  git push -u origin TWO-V2
+  234  cd ~/devops/v2-2/devsopsproj
+  235  git fetch origin
+  236  git switch main
+  237  git pull origin main
+  238  cat count2.sh
+  239  git branch -a
+  240  ls
+  241  pwd
+  242  cd devops
+  243  ls
+  244  gh auth status
+  245  gh auth login
+  246  gh auth status
+  247  ls
+  248  cd devops
+  249  ls
+  250  gh auth login
+  251  gh auth status
+  252  gh auth login
+  253  gh auth status
+  254  ls
+  255  gh repo create lab6 --public 
+  256  ls
+  257  mkdir lab6
+  258  ls
+  259  cd lab6
+  260  gh repo create lab6 --public
+  261  ls
+  262  gh api -X PUT repos/IBZELDIEV/lab6/collaborators/IBRA8971
+  263  gh api repos/IBZELDIEV/lab6/collaborators/IBRA8971
+  264  gh api user/repository_invitations
+  265  gh api repos/IBZELDIEV/lab6/invitations
+  266  gh api repos/IBZELDIEV/lab6/collaborators/IBRA8971
+  267  gh api -X DELETE repos/IBZELDIEV/lab6/collaborators/IBRA8971
+  268  gh issue create --repo IBZELDIEV/lab6 --title "create helloworld echo file" --body "echo hello Pearse from lab6" --assignee IBZELDIEV --label enhancement
+  269  git status
+  270  git remote -v
+  271  git clone git@github.com:IBZELDIEV/lab6.git
+  272  git status
+  273  ls
+  274  cd lab6
+  275  git status
+  276  cat > q1.sh <<'EOF'
+  277  #!/bin/bash
+  278  gh repo create lab6 --public
+  279  EOF
+  280  cat > q2.sh <<'EOF'
+  281  #!/bin/bash
+  282  gh api -X PUT repos/IBZELDIEV/lab6/collaborators/IBRA8971
+  283  EOF
+  284  cat > q3.sh <<'EOF'
+  285  #!/bin/bash
+  286  gh api repos/IBZELDIEV/lab6/collaborators/IBRA8971
+  287  EOF
+  288  cat > q4.sh <<'EOF'
+  289  #!/bin/bash
+  290  gh api -X DELETE repos/IBZELDIEV/lab6/collaborators/IBRA8971
+  291  EOF
+  292  cat > q5.sh <<'EOF'
+  293  #!/bin/bash
+  294  gh issue create --repo IBZELDIEV/lab6 --title "create helloworld echo file" --body "echo hello Pearse from lab6" --assignee IBZELDIEV --label enhancement
+  295  EOF
+  296  ls
+  297  git checkout -b Q12345
+  298  git add q1.sh q2.sh q3.sh q4.sh q5.sh
+  299  git commit -m "Add Q1 to Q5 lab scripts"
+  300  git push -u origin Q12345
+  301  ls
+  302  gh pr create --repo IBZELDIEV/lab6 --base main --head Q12345 --title "Merge Q12345" --body "Pull request for merge Q12345 branch"
+  303  git branch -avv
+  304  git log --oneline --decorate --all --graph
+  305  git checkout --orphan main
+  306  git commit --allow-empty -m "Create main branch"
+  307  git push -u origin main
+  308  gh pr create --repo IBZELDIEV/lab6 --base main --head Q12345 --title "Merge Q12345" --body "Pull request for merge Q12345 branch"
+  309  git checkout Q12345
+  310  git branch -D main
+  311  git push origin --delete main
+  312  git checkout -b main
+  313  git push -u origin main
+  314  nano q7.sh
+  315  nano q8.sh
+  316  cat q7.sh
+  317  cat q8.sh
+  318  nano q8.sh
+  319  git add q7.sh q8.sh
+  320  git commit -m "Add Q7 and Q8 scripts"
+  321  git push
+  322  ls
+  323  cd ~~
+  324  cd ~
+  325  ls
+  326  pwd
+  327  ls
+  328  cd devops
+  329  gh auth status
+  330  ls
+  331  mkdir lab9
+  332  ls
+  333  cd lab9
+  334  gh repo create lab9 --public
+  335  gh label create EPIC --description "Epic issue" --color 7057ff --repo IBZELDIEV/lab9
+  336  gh issue create --repo IBZELDIEV/lab9 --title "do lab9" --label EPIC
+  337  gh issue create --title "create validate-data script" --body "Create the validate-data script as required by Lab 9." --assignee @me --repo IBZELDIEV/lab9
+  338  ls
+  339  nano validate-data.sh
+  340  bash validate-data.sh "Ibrahim Eldiev" "01222222"
+  341  bash validate-data.sh "bobby lostonsss" "70222"
+  342  bash validate-data.sh "yoyoyooyoyoyoyoyo" "7070707070070707"
+  343  chmod +x validate-data.sh
+  344  ls
+  345  gh issue create
+  346  mkdir .github
+  347  mkdir .github/workflows
+  348  gh issue list
+  349  git init
+  350  git remote add origin git@github.com:IBZELDIEV/lab9.git
+  351  git remote -v
+  352  Welcome to Cloud Shell! Type "help" to get started.
+  353  Your Cloud Platform project in this session is set to certain-nexus-470803-i4.
+  354  Use `gcloud config set project [PROJECT_ID]` to change to a different project.
+  355  assassinscreedblackflag897@cloudshell:~ (certain-nexus-470803-i4)$ pwd
+  356  /home/assassinscreedblackflag897
+  357  assassinscreedblackflag897@cloudshell:~ (certain-nexus-470803-i4)$ ls
+  358  devops  README-cloudshell.txt
+  359  assassinscreedblackflag897@cloudshell:~ (certain-nexus-470803-i4)$ cd devops
+  360  assassinscreedblackflag897@cloudshell:~/devops (certain-nexus-470803-i4)$ gh auth status
+  361  github.com
+  362  assassinscreedblackflag897@cloudshell:~/devops (certain-nexus-470803-i4)$ ls
+  363  CA1-SOFTWARE  devopsweek1  devsopsProj  lab6  test1  v1  v1-2  v2  v2-2  week2  x00215326
+  364  assassinscreedblackflag897@cloudshell:~/devops (certain-nexus-470803-i4)$ mkdir lab9
+  365  assassinscreedblackflag897@cloudshell:~/devops (certain-nexus-470803-i4)$ ls
+  366  CA1-SOFTWARE  devopsweek1  devsopsProj  lab6  lab9  test1  v1  v1-2  v2  v2-2  week2  x00215326
+  367  assassinscreedblackflag897@cloudshell:~/devops (certain-nexus-470803-i4)$ cd lab9
+  368  assassinscreedblackflag897@cloudshell:~/devops/lab9 (certain-nexus-470803-i4)$ gh repo create lab9 --public
+  369  ✓ Created repository IBZELDIEV/lab9 on github.com
+  370  assassinscreedblackflag897@cloudshell:~/devops/lab9 (certain-nexus-470803-i4)$ gh label create EPIC --description "Epic issue" --color 7057ff --repo IBZELDIEV/lab9
+  371  ✓ Label "EPIC" created in IBZELDIEV/lab9
+  372  assassinscreedblackflag897@cloudshell:~/devops/lab9 (certain-nexus-470803-i4)$ gh issue create --repo IBZELDIEV/lab9 --title "do lab9" --label EPIC
+  373  Creating issue in IBZELDIEV/lab9
+  374  ? Body <Received>
+  375  ? Issue type Task
+  376  ? What's next? Submit
+  377  https://github.com/IBZELDIEV/lab9/issues/1
+  378  assassinscreedblackflag897@cloudshell:~/devops/lab9 (certain-nexus-470803-i4)$ gh issue create --title "create validate-data script" --body "Create the validate-data script as required by Lab 9." --assignee @me --repo IBZELDIEV/lab9
+  379  Creating issue in IBZELDIEV/lab9
+  380  https://github.com/IBZELDIEV/lab9/issues/2
+  381  assassinscreedblackflag897@cloudshell:~/devops/lab9 (certain-nexus-470803-i4)$ ls
+  382  assassinscreedblackflag897@cloudshell:~/devops/lab9 (certain-nexus-470803-i4)$ nano validate-data.sh
+  383  assassinscreedblackflag897@cloudshell:~/devops/lab9 (certain-nexus-470803-i4)$ bash validate-data.sh "Ibrahim Eldiev" "01222222"
+  384  PASS
+  385  assassinscreedblackflag897@cloudshell:~/devops/lab9 (certain-nexus-470803-i4)$ bash validate-data.sh "bobby lostonsss" "70222"
+  386  PASS
+  387  assassinscreedblackflag897@cloudshell:~/devops/lab9 (certain-nexus-470803-i4)$ bash validate-data.sh "yoyoyooyoyoyoyoyo" "7070707070070707"
+  388  FAIL
+  389  assassinscreedblackflag897@cloudshell:~/devops/lab9 (certain-nexus-470803-i4)$ chmod +x validate-data.sh
+  390  assassinscreedblackflag897@cloudshell:~/devops/lab9 (certain-nexus-470803-i4)$ ls
+  391  validate-data.sh
+  392  assassinscreedblackflag897@cloudshell:~/devops/lab9 (certain-nexus-470803-i4)$ gh issue create
+  393  failed to run git: fatal: not a git repository (or any parent up to mount point /)
+  394  Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+  395  assassinscreedblackflag897@cloudshell:~/devops/lab9 (certain-nexus-470803-i4)$ mkdir .github
+  396  assassinscreedblackflag897@cloudshell:~/devops/lab9 (certain-nexus-470803-i4)$ mkdir .github/workflows
+  397  assassinscreedblackflag897@cloudshell:~/devops/lab9 (certain-nexus-470803-i4)$ gh issue list
+  398  failed to run git: fatal: not a git repository (or any parent up to mount point /)
+  399  Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+  400  assassinscreedblackflag897@cloudshell:~/devops/lab9 (certain-nexus-470803-i4)$ git init
+  401  hint: Using 'master' as the name for the initial branch. This default branch name
+  402  hint: is subject to change. To configure the initial branch name to use in all
+  403  hint: of your new repositories, which will suppress this warning, call:
+  404  hint: 
+  405  hint:   git config --global init.defaultBranch <name>
+  406  hint: 
+  407  hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+  408  hint: 'development'. The just-created branch can be renamed via this command:
+  409  hint: 
+  410  hint:   git branch -m <name>
+  411  Initialized empD
+  412  git branch -M main
+  413  gh issue list
+  414  gh issue create --title "create yaml test script" --body "Create the YAML test script for GitHub Actions." --assignee @me --repo IBZELDIEV/lab9
+  415  LS
+  416  ls
+  417  nano .github/workflows/basictests.yml
+  418  git add .
+  419  git commit -m "Add validation script and GitHub Actions"
+  420  git push -u origin main
+  421  gh issue list
+  422  gh issue close 2
+  423  gh issue close 3
+  424  gh issue create --repo IBZELDIEV/lab9 --title "create lab9 project view" --body "Create a GitHub project called lab9 with one simple table view containing only LABEL, TITLE and ASSIGNEE columns." --assignee @me --label enhancement
+  425  ls
+  426  git switch -c test
+  427  nano validate-data.sh
+  428  bash validate-data.sh "abcdefghijklmnopqrst" "0123456789"
+  429  git add .
+  430  git commit -m  "updated 15 to 20"
+  431  git push -u origin test
+  432  history > history.txt
+  433  nano history.txt
+  434  git add history.text
+  435  ls
+  436  git add history.txt
+  437  git commit -m "Add lab 9 command history"
+  438  git push origin test
+  439  git switch main
+  440  git merge test
+  441  git push -u origin main
+  442  ls
+  443  cd devops
+  444  ls
+  445  PWD
+  446  pwd
+  447  ls
+  448  cd devops
+  449  ls
+  450  docker --version
+  451  tar xvf doc.tar
+  452  ls
+  453  cd docker-bash
+  454  ls
+  455  cat dockerfile
+  456  docker build -t bash .
+  457  docker run -t bash
+  458  ls
+  459  cd .
+  460  ls
+  461  cd .
+  462  ls
+  463  cd ..
+  464  ls
+  465  cd ~/docker-your-bash
+  466  ls
+  467  cat urhellow.sh
+  468  nano Dockerfile
+  469  docker build -t ur-bash .
+  470  cat urhellow.sh
+  471  nano Dockerfile
+  472  docker build -t ur-bash .
+  473  docker run -t ur-bash
+  474  docker images
+  475  cd ~/docker-py2test
+  476  ls
+  477  docker run -t py2test
+  478  docker build -t py2test .
+  479  docker run -t py2test
+  480  cd ~/docker-py3test
+  481  ls
+  482  cat main.py
+  483  cd ~
+  484  ls
+  485  gh auth status
+  486  ls
+  487  gh status
+  488  git remote -v
+  489  git remote set-url origin
+  490  git remote set-url origin https://github.com/IBZELDIEV/devopsCA1sw.git
+  491  git remote -v
+  492  ls
+  493  mkdir CA2
+  494  ls
+  495  cd CA2
+  496  git clone https://github.com/pearse1104/devopsCA2q1.git
+  497  ls
+  498  cd devopsCA2q1
+  499  ls
+  500  git remote -v
+  501  git remote set-url origin IBZELDIEV/DevOpsCA2q1
+  502  git remote -v
+  503  ls
+  504  git add .
+  505  git commit -m  "1st push"
+  506  ls
+  507  git push origin main
+  508  git remote add origin git@github.com:IBZELDIEV/devopsCA2q1.git
+  509  git push -u origin main
+  510  cat cicd.yml
+  511  cat index.html
+  512  git remote set-url origin https://github.com/IBZELDIEV/DevOpsCA2q1.git
+  513  git remote -v
+  514  git push -u origin main
+  515  git remote set-url origin git@github.com:IBZELDIEV/DevOpsCA2q1.git
+  516  ssh -T git@github.com
+  517  git push -u origin main
+  518  ls
+  519  ls 
+  520  pwd
+  521  ls
+  522  git remote set-url origin https://github.com/IBZELDIEV/DevOpsCA2q1.git
+  523  git remote -v
+  524  git push -u origin main
+  525  ssh -T git@github.com
+  526  git push -u origin main
+  527  git remote set-url origin git@github.com:IBZELDIEV/DevOpsCA2q1.git
+  528  git remote -v
+  529  git push -u origin main
+  530  ls
+  531  cat cicd.yml
+  532  cat html.
+  533  cat hmtl.index
+  534  cat index.html
+  535  nano cicd.yml
+  536  git add cicd.yml
+  537  git add index.html
+  538  git commit -m "fixed cicd.yml"
+  539  git push -u origin main
+  540  nano index.html
+  541  whoami > Me.txt
+  542  history > History.txt
